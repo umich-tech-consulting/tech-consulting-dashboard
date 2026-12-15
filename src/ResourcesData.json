@@ -182,6 +182,21 @@
         "name": "Mcard Lost and Found Card Form",
         "url": "https://teamdynamix.umich.edu/TDClient/40/Portal/Requests/TicketRequests/NewForm?ID=uoo8eq0AulU_&RequestorType=Service",
         "description": "Notify a cardholder that their card has been found and turned in"
+      },
+      {
+        "name": "Mcard Printer Overview",
+        "url": "https://youtu.be/S-embx97U7A?si=WCO-kzHdPjyA_ztK",
+        "description": "High level overview of the Swiftpro printers."
+      },
+      {
+        "name": "Mcard Printer Maintenance Video Tutorial",
+        "url": "https://youtu.be/k-IA5i9J8Nw?si=l3RbcUMwokj0TVJy",
+        "description": "Video tutorial on general maintenance for the MCard printers."
+      },
+      {
+        "name": "Installing Ribbon and Film",
+        "url": "https://www.youtube.com/watch?v=Jm-zHPNHpZY",
+        "description": "Video tutorial on installing ribbon and film for the MCard printers."
       }
     ]
   },
